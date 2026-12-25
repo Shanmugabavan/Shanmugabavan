@@ -5,7 +5,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Shanmugabavan&label=Profile%20views&color=0e75b6&style=flat" alt="Shanmugabavan" /> </p>
 
 - 🔭 Currently doing: Software Engineer
-- 📫 How to reach me: shanmugakumar.18@cse.mrt.ac.lk
+- 📫 How to reach me: shanmugabavan25621@gmail.com
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
